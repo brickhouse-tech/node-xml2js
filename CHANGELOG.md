@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.1.14](https://github.com/brickhouse-tech/node-xml2js/compare/v1.1.13...v1.1.14) (2026-12-03)
+
 ## [1.1.13](https://github.com/brickhouse-tech/node-xml2js/compare/v1.1.12...v1.1.13) (2026-12-01)
 
 ## [1.1.12](https://github.com/brickhouse-tech/node-xml2js/compare/v1.1.11...v1.1.12) (2026-11-08)
